@@ -4,7 +4,7 @@ A simple, fast, and lightweight Android utility built to help you track your Mob
 
 ## Download
 
-**[Download Joe MoMo & Cash Tracker v1.0 (APK)](https://github.com)**
+**[Download Joe MoMo & Cash Tracker v1.0 (APK)](https://github.com/asif-joe/joe-momo-tracker/releases/download/v1.0/Joe.MoMo.CashTracker.apk)**
 
 ## Features
 * **Mobile Money Tracking:** Keep a clear record of your incoming and outgoing MoMo transactions.
@@ -19,4 +19,5 @@ A simple, fast, and lightweight Android utility built to help you track your Mob
 
 ## Contact & Feedback
 Have questions, feedback, or suggestions? Reach out directly on WhatsApp:
-* **WhatsApp:** [Chat with Asif Joe](https://wa.me)
+* **WhatsApp:** [Chat with Asif Joe](https://wa.me/256751255099
+)
